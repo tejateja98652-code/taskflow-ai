@@ -7,7 +7,7 @@ A smart task and project manager with AI suggestions.
 - Backend: Node.js + Express
 - Database: MongoDB
 - Auth: JWT
-- AI: Claude API
+- AI: Google Gemini API
 
 ## Developer
 Ravi Teja — Full Stack Developer in Progress 🚀
